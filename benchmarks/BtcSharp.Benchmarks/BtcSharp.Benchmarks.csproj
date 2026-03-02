@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BenchmarkDotNet" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\BtcSharp\BtcSharp.csproj" />
+    <ProjectReference Include="..\..\src\BtcSharp.Secp256k1\BtcSharp.Secp256k1.csproj" />
+  </ItemGroup>
+</Project>

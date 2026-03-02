@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>BtcSharp</RootNamespace>
+    <AssemblyName>BtcSharp</AssemblyName>
+    <PackageId>BtcSharp</PackageId>
+    <Description>Clean C# Bitcoin library - keys, addresses, transactions, scripts, PSBT, HD wallets, and more. Pure managed .NET with no native dependencies.</Description>
+    <Authors>BtcSharp Contributors</Authors>
+    <PackageTags>bitcoin;cryptocurrency;blockchain;wallet;transactions;bip32;bip39;segwit;taproot</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/btcsharp/btcsharp</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BtcSharp.Secp256k1\BtcSharp.Secp256k1.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="BtcSharp.Tests" />
+  </ItemGroup>
+</Project>

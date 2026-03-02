@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>BtcSharp.Secp256k1</RootNamespace>
+    <AssemblyName>BtcSharp.Secp256k1</AssemblyName>
+    <PackageId>BtcSharp.Secp256k1</PackageId>
+    <Description>Pure managed C# implementation of secp256k1 elliptic curve cryptography. ECDSA, Schnorr (BIP-340), and key generation with no native dependencies.</Description>
+    <Authors>BtcSharp Contributors</Authors>
+    <PackageTags>bitcoin;secp256k1;ecdsa;schnorr;elliptic-curve;cryptography</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/btcsharp/btcsharp</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+</Project>
