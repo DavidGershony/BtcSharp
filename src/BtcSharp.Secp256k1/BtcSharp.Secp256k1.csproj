@@ -7,7 +7,7 @@
     <Authors>BtcSharp Contributors</Authors>
     <PackageTags>bitcoin;secp256k1;ecdsa;schnorr;elliptic-curve;cryptography</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/btcsharp/btcsharp</RepositoryUrl>
+    <RepositoryUrl>https://github.com/DavidGershony/BtcSharp</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
   </PropertyGroup>
 </Project>

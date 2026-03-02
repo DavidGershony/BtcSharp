@@ -7,7 +7,7 @@
     <Authors>BtcSharp Contributors</Authors>
     <PackageTags>bitcoin;cryptocurrency;blockchain;wallet;transactions;bip32;bip39;segwit;taproot</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/btcsharp/btcsharp</RepositoryUrl>
+    <RepositoryUrl>https://github.com/DavidGershony/BtcSharp</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
   </PropertyGroup>
 
